@@ -10,7 +10,8 @@ public class Launcher extends Application {
     // Initialize the play
     Play play = new Play(primaryStage);
 
-    // Prepare a new scene and call it "firstView". It is semantically equal to FXMLLoader.load
+    // Prepare a new scene and call it "firstView". 
+    // It is semantically equal to FXMLLoader.load
     play.prepare("firstView", MyController.class.getResource("my.fxml"));
 
     // Put the scene "firstView" on the stage. It is semantically equal to stage.setScene
@@ -33,8 +34,8 @@ The methods `prepare` and `setScene` can also be used to get from one scene to a
 For example, a second scene can be shown by a controller with the following code : 
 
 ```java
-    ...
-    play.prepare("secondView", SecondViewController.class.getResource("secondView.fxml"));
-    play.setScene("secondView");
-    ...
+...
+play.prepare("secondView", SecondViewController.class.getResource("secondView.fxml"));
+play.setScene("secondView");
+...
 ```
