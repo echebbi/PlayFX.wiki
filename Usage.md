@@ -1,4 +1,4 @@
-= Launch a simple application
+# Launch a simple application
 
 The heart of the framework is the class [Play](https://github.com/KazeJiyu/playfx/blob/master/src/main/java/fr/kazejiyu/playfx/Play.java). It's usage is pretty close to the standard JavaFX's API ; here is a sample of a simple application :
 
@@ -26,7 +26,7 @@ public class Launcher extends Application {
 }
 ```
 
-= Go to another scene
+# Go to another scene
 
 The methods `prepare` and `setScene` can also be used to get from one scene to another.
 
