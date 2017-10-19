@@ -1,3 +1,6 @@
 1. Usage
-  i) Launch a simple application
+  i) Launch a simple
   ii) Go to another scene
+2. Test
+  i) Coucou
+  ii) Coucou2
