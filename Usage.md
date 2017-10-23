@@ -29,13 +29,18 @@ public class Launcher extends Application {
 
 # Go to another scene
 
-The methods `prepare` and `setScene` can also be used to get from one scene to another.
+Just like with standard JavaFX's API, the method `setScene` can be used to display a new scene : 
 
-For example, a second scene can be shown by a controller with the following code : 
+```java
+...
+play.setScene("secondView");
+...
+```
+
+The scene "secondView" must have been loaded previously by PlayFX : 
 
 ```java
 ...
 play.prepare("secondView", SecondViewController.class.getResource("secondView.fxml"));
-play.setScene("secondView");
 ...
 ```
