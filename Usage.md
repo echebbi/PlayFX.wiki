@@ -32,15 +32,11 @@ public class Launcher extends Application {
 Just like with standard JavaFX's API, the method `setScene` can be used to display a new scene : 
 
 ```java
-...
 play.setScene("secondView");
-...
 ```
 
 The scene "secondView" must have been loaded previously by PlayFX : 
 
 ```java
-...
 play.prepare("secondView", SecondViewController.class.getResource("secondView.fxml"));
-...
 ```
