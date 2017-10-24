@@ -18,7 +18,7 @@ public class Launcher extends Application {
     play.setScene("firstView");
 
     // Finally, let the show begin ! It is semantically equal to stage.show
-    play.start();
+    play.show();
   }
 
   public static void main(String[] args) {
