@@ -37,7 +37,9 @@ In this case, "user.name" likely relates to the property describing the name of 
 
 ## Configuration files
 
-First of all, primitive dependencies can be specified into standard properties files. Such files must be formatted as pairs `key=value`.
+Configuration files are files called `config.properties` and that rely in the same folders than JavaFX's controllers.
+
+Primitive dependencies can be specified into standard properties files. Such files must be formatted as pairs `key=value`.
 
 For example, the following file defines three dependencies configuring the logging: 
 
@@ -72,6 +74,6 @@ A `Function` is used instead of a `Map` in order to make PlayFX more generic.
 
 ## Failure management
 
-PlayFX uses an instance of `java.util.Logger` to log it's errors.
+PlayFX uses an instance of `java.util.Logger` to log its errors.
 
 Hence, if a field cannot be injected a message will be sent to this logger. More informations can be found in the [dedicated page](https://github.com/KazeJiyu/PlayFX/wiki/Logging).
